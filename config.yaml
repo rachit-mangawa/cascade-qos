@@ -91,9 +91,6 @@ cascade:
   write_back_tier1: true           # cache accepted Tier 1 decisions into Tier 0
   allow_tier2_write_back: false    # ADR-003: never write Tier 2 decisions back to Tier 0 in Stage 4
 
-  # --- Tier 1 Fallback (local Laya model; set tier1_backend: laya) ---
-  laya_model_id: convaiinnovations/laya
-
   qos_archetypes:
     high_throughput_streaming:
       description: "Real-time video/audio streaming or live feeds prioritizing sustained throughput and low latency over rare silent retries."
@@ -120,10 +117,10 @@ cascade:
 llm:
   # --- Tier 2: Reasoner LLM (NVIDIA NIM 40 RPM -> Groq -> Gemini fallback chain) ---
   # Active provider: nvidia_nim | gemini | groq | openai | anthropic | ollama | mock
-  provider: groq
-  model: openai/gpt-oss-20b
-  base_url: https://api.groq.com/openai/v1
-  api_key_env: GROQ_API_KEY
+  provider: ollama
+  model: qwen2.5:1.5b
+  base_url: http://localhost:11434
+  api_key_env: ""
   rpm_limit: 30
   enable_thinking: false
   temperature: 0.0
