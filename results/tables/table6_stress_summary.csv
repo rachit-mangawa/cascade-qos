@@ -1,0 +1,13 @@
+Suite,Slice,Queries,Mean Regret,P50 Latency (ms),Cost/1k (USD)
+Scalability,N=25,12,0.0000,468.34,$0.0500
+Scalability,N=100,12,0.0000,466.45,$0.0500
+Scalability,N=500,12,0.0000,467.88,$0.0500
+Scalability,N=2507,12,0.0014,474.82,$0.0500
+Missingness,Clean,20,0.0000,466.70,$0.0500
+Missingness,CORRELATED 10%,20,0.0001,466.43,$0.0500
+Missingness,CORRELATED 25%,20,0.0000,466.71,$0.0500
+Missingness,MCAR 10%,20,0.0027,609.62,$0.0500
+Missingness,MCAR 25%,20,0.0112,469.81,$0.0500
+Online Stream,seen_burst,20,0.0006,674.34,$0.0500
+Online Stream,paraphrase_shift,20,0.0000,463.19,$0.0500
+Online Stream,novel_shift,20,0.0013,295.43,$0.0500

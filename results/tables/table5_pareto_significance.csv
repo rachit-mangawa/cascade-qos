@@ -1,0 +1,10 @@
+Method,Pareto HV,P95 (ms),P99 (ms),Cost-First,Accuracy-First,p_holm,Cliff's d
+Mixed + LLM Reasoner (Ours),0.7373,968.1,1977.1,0.0678,0.0097,—,—
+Cascade Cost-Matched,0.7531,967.4,1976.0,0.0678,0.0097,1,0.000
+Exact-Hash T0 Ablation,0.9781,957.7,1966.6,0.0678,0.0097,1,0.000
+Margin Router (T0->T2),0.0000,8379.4,10090.1,0.1259,0.0410,0.01841,-0.212
+Cascade Local (T1+T2),0.0000,10431.7,16673.9,0.2191,0.0590,0.0002712,-0.402
+Supervised Ridge (T1),24.6628,16.3,21.0,0.0025,0.0066,0.08695,-0.301
+Non-Decoupled LLM Cascade,0.0000,8607.1,21615.6,0.1098,0.0426,3.463e-06,-0.664
+Direct Weight (No Archetypes),0.0000,10028.2,11133.2,0.3073,0.0795,8.158e-06,-0.634
+Pure Tier 2 LLM (Ref.),0.0000,11077.0,16652.7,0.3077,0.0804,1.452e-06,-0.667

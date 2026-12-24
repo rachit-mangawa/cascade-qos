@@ -1,0 +1,6 @@
+Regime,Queries,Valid Weights (%),Det. Fallback (%),Max Query Regret,P99 Latency (ms)
+Stable (Cold),1350,100.00,0.07,0.4094,11512.2
+Stable (Warm),2700,100.00,0.15,0.4094,11502.7
+OOD Hard,2700,100.00,0.56,0.5780,12947.3
+Paraphrased,4000,100.00,0.00,0.2299,1990.5
+WS-DREAM #2 Drift,80,—,—,—,—
